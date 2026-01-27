@@ -1,3 +1,7 @@
+# IMPLEMENTASI WITH AI
+https://chat.deepseek.com/share/nso1hojir4f9diy0ir 
+open this URL to see how fariz solve the task
+
 # Task 1 Implementation: Add Order Product Lists on Order Detail
 
 ## What Was Required
